@@ -245,6 +245,7 @@ $global_schema_json = json_encode([
   <link rel="alternate" hreflang="x-default" href="<?= e($canonical_url) ?>">
   <?php endif; ?>
   <link rel="sitemap" type="application/xml" title="Sitemap" href="<?= e($site_origin) ?>/sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="Unity Peak UK IT &amp; Engineering Blog RSS" href="<?= e($site_origin) ?>/feed.xml">
   <link rel="alternate" type="text/plain" title="LLMs.txt" href="<?= e($site_origin) ?>/llms.txt">
   
   <!-- UK Business Geo Meta Tags -->

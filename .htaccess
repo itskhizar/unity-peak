@@ -33,8 +33,9 @@ ErrorDocument 500 /500.php
     RewriteCond %{HTTP:X-Forwarded-Proto} !https
     RewriteRule ^(.*)$ https://unity-peak.com/$1 [R=301,L]
 
-    # Dynamic XML Sitemap (reads live published URLs from DB, zero duplicate aliases)
+    # Dynamic XML Sitemap & RSS Feed (reads live published URLs from DB)
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
+    RewriteRule ^feed\.xml$ feed.php [L]
 
     # 301 Redirect /index.php and /index to root /
     RewriteCond %{THE_REQUEST} \s/+index(\.php)?[\s?] [NC]
