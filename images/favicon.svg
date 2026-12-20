@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0B1120"/>
+  <defs>
+    <linearGradient id="favLGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="favRGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="favCGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(8, 8) scale(1)">
+    <polygon points="6,39 24,29 42,39 36,42 24,34 12,42" fill="#3B82F6" opacity="0.3" />
+    <polygon points="24,6 6,38 24,28" fill="url(#favLGrad)" />
+    <polygon points="24,6 42,38 24,28" fill="url(#favRGrad)" />
+    <polygon points="24,6 18,21 24,17 30,21" fill="url(#favCGrad)" />
+    <line x1="24" y1="6" x2="24" y2="28" stroke="#93C5FD" stroke-width="1.4" opacity="0.9" />
+    <circle cx="24" cy="6" r="2.2" fill="#FFFFFF" />
+  </g>
+</svg>

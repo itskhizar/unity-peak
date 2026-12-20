@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48" fill="none">
+  <defs>
+    <linearGradient id="upLGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="upRGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="upCGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="upTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+  </defs>
+  <!-- Icon Mark -->
+  <g transform="translate(2, 0)">
+    <polygon points="6,39 24,29 42,39 36,42 24,34 12,42" fill="#3B82F6" opacity="0.3" />
+    <polygon points="24,6 6,38 24,28" fill="url(#upLGradDark)" />
+    <polygon points="24,6 42,38 24,28" fill="url(#upRGradDark)" />
+    <polygon points="24,6 18,21 24,17 30,21" fill="url(#upCGradDark)" />
+    <line x1="24" y1="6" x2="24" y2="28" stroke="#93C5FD" stroke-width="1.2" opacity="0.9" />
+    <circle cx="24" cy="6" r="1.8" fill="#FFFFFF" />
+  </g>
+  <!-- Text: UNITY PEAK -->
+  <text x="56" y="27" font-family="'Sora', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="20" letter-spacing="-0.02em" fill="#FFFFFF">UNITY <tspan fill="url(#upTextGrad)">PEAK</tspan></text>
+  <text x="57" y="38" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="7.5" letter-spacing="0.22em" fill="#94A3B8">DIGITAL AGENCY &bull; UK</text>
+</svg>

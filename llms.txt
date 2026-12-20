@@ -1,0 +1,56 @@
+# Unity Peak — UK IT Services & Bespoke Software Engineering
+
+> Unity Peak (https://unity-peak.com) is a UK-headquartered IT services, bespoke software engineering, cloud DevOps, AI automation, and authority SEO company based at 137 Cricklade Road, Swindon, SN2 1AD, United Kingdom. We serve startups, SMEs, and enterprises across the United Kingdom (Swindon, London, Manchester, Birmingham, Bristol, Leeds, Reading, Oxford, Edinburgh, Glasgow) and worldwide with 100% client IP ownership, 24-hour technical scoping, and a 99.95% production SLA.
+
+## Company Facts
+- **Legal Name:** Unity Peak
+- **Headquarters:** 137 Cricklade Road, Swindon, Wiltshire, SN2 1AD, United Kingdom
+- **Website:** https://unity-peak.com
+- **Telephone & WhatsApp:** +44 7399 049848
+- **Email:** hello@unity-peak.com
+- **Operating Hours:** Monday–Friday, 09:00–18:00 GMT/BST
+- **Core Guarantee:** 100% Client IP & Source Code Ownership, Mutual NDA, 99.95% Production SLA, 24-Hour Scoping Turnaround
+
+## Core Pages
+- [Home — UK IT Services & Software Engineering](https://unity-peak.com/): Overview of Unity Peak's UK IT services, delivery metrics, client case studies, and FAQs.
+- [IT Services in the UK (All 14 Disciplines)](https://unity-peak.com/services): Complete directory of software engineering, cloud, AI, design, e-commerce, data analytics, and SEO services.
+- [Start a Project / Technical Scoping](https://unity-peak.com/start-project): Interactive project intake and 24-hour milestone quote request.
+- [Portfolio & Client Case Studies](https://unity-peak.com/portfolio): Verified commercial platforms delivered across UK healthcare, education, ERP, e-commerce, and SaaS.
+- [About Unity Peak](https://unity-peak.com/about): Company mission, UK governance model, and engineering leadership.
+- [Leadership & Engineering Team](https://unity-peak.com/team): Senior architects, engineers, and strategists.
+- [Engineering Insights & Blog](https://unity-peak.com/blog): Technical guides on web architecture, branding, business intelligence, and digital growth.
+- [Contact Unity Peak UK](https://unity-peak.com/contact): Direct Swindon UK office contact, phone, email, and WhatsApp consultation.
+
+## 14 Specialist IT & Digital Engineering Services
+- [Website Development](https://unity-peak.com/website-development): Bespoke corporate websites, portals, and high-speed SEO-ready web platforms.
+- [Web Application Development](https://unity-peak.com/web-application-development): Custom enterprise SaaS platforms, APIs, ERP systems, and scalable backends.
+- [Mobile Application Development](https://unity-peak.com/mobile-application-development): Cross-platform iOS and Android apps built with Flutter and React Native.
+- [Cloud Infrastructure & DevOps](https://unity-peak.com/cloud-infrastructure-devops): AWS, Azure, Kubernetes, Docker, CI/CD pipelines, and 99.95% SLA cloud hosting.
+- [Dedicated Engineering Teams](https://unity-peak.com/dedicated-engineering-teams): Autonomous full-stack engineering squads managed under UK technical governance.
+- [AI & Automation Engines](https://unity-peak.com/ai-automation-engines): Enterprise LLM agents, RAG knowledge bases, workflow automation, and OCR pipelines.
+- [Curated Links, Guest Posts & Authority SEO Outreach](https://unity-peak.com/curated-links-guest-posts-seo): White-hat editorial backlinks and verified high-DA publisher placements with native UK/US copywriting.
+- [E-commerce Development](https://unity-peak.com/ecommerce-development): High-conversion Shopify Plus, WooCommerce, and custom e-commerce stores.
+- [E-commerce Account Management](https://unity-peak.com/ecommerce-account-management): Amazon FBA, TikTok Shop, catalogue optimisation, and PPC advertising management.
+- [Logo & Brand Identity Design](https://unity-peak.com/logo-and-brand-identity-design): Distinctive visual identities, vector logo suites, and brand guidelines.
+- [Graphic Design](https://unity-peak.com/graphic-design): Pitch decks, marketing collaterals, and high-impact digital design assets.
+- [Data Science & Analytics](https://unity-peak.com/data-science-and-analytics): Power BI dashboards, automated ETL pipelines, and predictive business intelligence.
+- [Architecture Design](https://unity-peak.com/architecture-design): Precision 2D/3D BIM drafting and architectural permit drawings.
+- [Interior Design](https://unity-peak.com/interior-design): Photorealistic 3D interior renderings and commercial spatial layouts.
+
+## Featured Client Case Studies
+- [TA Recruit — UK Healthcare & Medical Staffing Portal](https://unity-peak.com/ta-recruit-uk-healthcare-medical-staffing-portal)
+- [Filenod Academy — Cloud LMS & Student Portal](https://unity-peak.com/filenod-academy-cloud-learning-management-student-portal)
+- [Filenod Incubation — Startup Accelerator Portal](https://unity-peak.com/filenod-incubation-startup-accelerator-venture-portal)
+- [Fine Art Minerals — Bespoke Sales, Inventory & Expense ERP](https://unity-peak.com/fine-art-minerals-bespoke-sales-inventory-expense-erp-system)
+- [Shoppulss — Multi-Category E-Commerce Marketplace](https://unity-peak.com/shoppulss-modern-multi-category-e-commerce-marketplace)
+- [Dalile — Bilingual Business Directory & Discovery Portal](https://unity-peak.com/dalile-bilingual-business-directory-commercial-discovery-portal)
+- [QissaNect — Interactive Storytelling Web & Mobile Apps](https://unity-peak.com/qissanect-interactive-storytelling-web-platform-mobile-apps)
+- [ToolsFlash — 50+ High-Performance Online Web Utilities Suite](https://unity-peak.com/toolsflash-50-high-performance-online-web-utilities-suite)
+- [FontBlast — Interactive Typography Engine & Webfont Studio](https://unity-peak.com/fontblast-interactive-typography-engine-webfont-studio)
+
+## XML Sitemap & Legal Policies
+- [XML Sitemap](https://unity-peak.com/sitemap.xml)
+- [Privacy Policy](https://unity-peak.com/privacy-policy)
+- [Terms and Conditions](https://unity-peak.com/terms-and-conditions)
+- [Intellectual Property Policy](https://unity-peak.com/intellectual-property)
+- [Accessibility Statement](https://unity-peak.com/accessibility)

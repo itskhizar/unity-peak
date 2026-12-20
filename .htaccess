@@ -1,0 +1,156 @@
+RewriteOptions inherit
+# ==============================================================
+# UNITY PEAK - High Performance Apache & LiteSpeed Configuration
+# Canonical HTTPS/non-www 301s, Clean URLs, Dynamic Sitemap,
+# Gzip, Browser Caching, Security Headers (Zero GSC Errors)
+# ==============================================================
+
+Options -Indexes +FollowSymLinks
+DirectoryIndex index.php index.html
+
+ErrorDocument 403 /403.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block access to hidden files, SQL directories, and internal folders
+    RewriteRule ^include/sqls/ - [F,L]
+    RewriteRule ^uploads/attachments/(.*\.php) - [F,L]
+    RewriteRule ^\.git - [F,L]
+    RewriteRule ^scratch/ - [F,L]
+    RewriteRule ^requirments/ - [F,L]
+
+    # Canonical Host & Protocol Enforcement (Production unity-peak.com only)
+    # 1) Redirect www.unity-peak.com to https://unity-peak.com (301)
+    RewriteCond %{HTTP_HOST} ^www\.unity-peak\.com$ [NC]
+    RewriteRule ^(.*)$ https://unity-peak.com/$1 [R=301,L]
+
+    # 2) Force HTTPS on unity-peak.com (301)
+    RewriteCond %{HTTP_HOST} ^unity-peak\.com$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^(.*)$ https://unity-peak.com/$1 [R=301,L]
+
+    # Dynamic XML Sitemap (reads live published URLs from DB, zero duplicate aliases)
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+    # 301 Redirect /index.php and /index to root /
+    RewriteCond %{THE_REQUEST} \s/+index(\.php)?[\s?] [NC]
+    RewriteRule ^index(\.php)?$ / [R=301,L]
+
+    # 301 Redirect legacy prefixed routes to clean canonical root slugs
+    RewriteRule ^service-details/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^services/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^case-study/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^portfolio/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^blog-post/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^blog/([^/]+)/?$ /$1 [R=301,L]
+    RewriteRule ^team-member/([^/]+)/?$ /$1 [R=301,L]
+
+    # 301 Redirect legal aliases to canonical URLs
+    RewriteRule ^terms-of-service/?$ /terms-and-conditions [R=301,L]
+    RewriteRule ^terms/?$ /terms-and-conditions [R=301,L]
+    RewriteRule ^privacy/?$ /privacy-policy [R=301,L]
+
+    # 301 Redirect direct .php requests (GET only, excluding admin & system endpoints) to clean URLs
+    RewriteCond %{REQUEST_METHOD} ^GET$
+    RewriteCond %{THE_REQUEST} \s/+([^.\s/]+)\.php[\s?] [NC]
+    RewriteCond %{REQUEST_URI} !^/(admin|process|router|sitemap|newsletter-subscribe|logout|403|404|500)\.php [NC]
+    RewriteRule ^([^/]+)\.php$ /$1 [R=301,L]
+
+    # Remove trailing slash on non-directory URLs (301) to prevent duplicate URLs
+    RewriteCond %{REQUEST_METHOD} ^GET$
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [R=301,L]
+
+    # Don't touch actual existing files or directories
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # 1. Clean URL Rewriting for physical PHP files: /about -> about.php, /services -> services.php
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^([^/]+)/?$ $1.php [L,QSA]
+
+    # 2. Direct Clean Root-Level Slugs: e.g. /website-development -> router.php?slug=$1
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([^/]+)/?$ router.php?slug=$1 [L,QSA]
+</IfModule>
+
+# ==============================================================
+# Browser Caching & Performance Optimization
+# ==============================================================
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+
+    # Dynamic Content
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType application/json "access plus 0 seconds"
+    ExpiresByType application/xml "access plus 1 hour"
+    ExpiresByType text/xml "access plus 1 hour"
+
+    # Static Assets & Media (1 Year Immutable Cache)
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+
+    # Webfonts (1 Year Immutable Cache)
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/otf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+    ExpiresByType application/font-woff2 "access plus 1 year"
+
+    # Scripts and Styles (1 Month Cache)
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+</IfModule>
+
+# ==============================================================
+# Gzip / Deflate Compression
+# ==============================================================
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE font/ttf
+    AddOutputFilterByType DEFLATE font/otf
+    AddOutputFilterByType DEFLATE font/woff
+    AddOutputFilterByType DEFLATE font/woff2
+</IfModule>
+
+# ==============================================================
+# HTTP Security & Caching Headers
+# ==============================================================
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+    <FilesMatch "\.(ico|jpe?g|png|gif|svg|webp|avif|woff2?|ttf|otf)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>

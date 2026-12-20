@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="upLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="upRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="upCrestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="upBaseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <!-- Base Ground Reflection / Shadow -->
+  <polygon points="6,39 24,29 42,39 36,42 24,34 12,42" fill="url(#upBaseGrad)" />
+  <!-- Left Mountain Facet -->
+  <polygon points="24,6 6,38 24,28" fill="url(#upLeftGrad)" />
+  <!-- Right Mountain Facet -->
+  <polygon points="24,6 42,38 24,28" fill="url(#upRightGrad)" />
+  <!-- Center Facet / Prismatic Summit -->
+  <polygon points="24,6 18,21 24,17 30,21" fill="url(#upCrestGrad)" />
+  <!-- Center Ridge Line -->
+  <line x1="24" y1="6" x2="24" y2="28" stroke="#93C5FD" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
+  <!-- Summit Star Highlight -->
+  <circle cx="24" cy="6" r="1.8" fill="#FFFFFF" />
+</svg>

@@ -1,0 +1,49 @@
+# Unity Peak (unity-peak.com) — Search Engine & AI Crawler Directives
+# UK IT Services, Bespoke Software Engineering, Cloud DevOps & SEO Agency
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /include/
+Disallow: /uploads/attachments/
+Disallow: /scratch/
+Disallow: /requirments/
+Disallow: /login
+Disallow: /signup
+Disallow: /logout
+Disallow: /process
+Disallow: /maintenance
+Disallow: /newsletter-subscribe
+Disallow: /privacy-contact
+
+# Explicitly welcome Google, Bing & Generative AI Search / Answer Engines (GEO & AEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & AI Discovery Index
+Sitemap: https://unity-peak.com/sitemap.xml
+# LLMs.txt (GEO / AI Crawler Knowledge Index): https://unity-peak.com/llms.txt
