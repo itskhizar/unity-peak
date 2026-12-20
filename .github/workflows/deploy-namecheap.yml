@@ -30,7 +30,7 @@ jobs:
 
       - name: Validate sitemap.xml and SEO files
         run: |
-          xmllint --noout sitemap.xml
+          php -r 'libxml_use_internal_errors(true); if (!simplexml_load_file("sitemap.xml")) { foreach (libxml_get_errors() as $e) echo $e->message; exit(1); } echo "sitemap.xml is valid XML\n";'
           test -f robots.txt
           test -f llms.txt
           test -f .htaccess
